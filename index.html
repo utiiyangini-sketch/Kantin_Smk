@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kantin Smk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<aside>
+  <h1>Kantin Sekolah</h1>
+  <p>Kantin SMKN 1 PUSAKANAGARA</p>
+  <nav>
+    <a href="#"> Beranda</a>
+    <a href="#menu"> Menu</a>
+    <a href="#cart"> Keranjang</a>
+    <a href="#"> Riwayat Pesanan</a>
+    <a href="#"> Tentang</a>
+  </nav>
+  <div class="school"><br>SMKN 1 PUSAKANAGARA</div>
+</aside>
+
+<main>
+  <header>
+    <input id="search" placeholder=" Cari menu makanan...">
+    <b>Kantin SMKN 1 PUSAKANAGARA</b>
+  </header>
+
+  <section class="banner">
+    <h2>Selamat Datang di Kantin SMKN 1 Pusakanagara<br>
+    <span>Kantin SMK</span></h2>
+    <p>Pesan makanan favoritmu dengan mudah!</p>
+    <a href="#menu">Pesan Sekarang →</a>
+  </section>
+
+  <div class="content">
+    <section id="menu">
+      <h2> Daftar Menu</h2>
+      <div class="products">
+        <div class="product" data-name="Nasi Goreng">
+          <img src="nasgor.webp">
+          <h3>Nasi Goreng</h3><p>Rp 5.000</p>
+          <button onclick="add('Nasi Goreng',5000)">+ Tambah</button>
+        </div>
+        <div class="product" data-name="Mie Goreng">
+          <img src="mie goreng.jpg">
+          <h3>Mie Goreng</h3><p>Rp 10.000</p>
+          <button onclick="add('Mie Goreng',10000)">+ Tambah</button>
+        </div>
+        <div class="product" data-name="Bakso">
+          <img src="bakso.webp">
+          <h3>Bakso</h3><p>Rp 10.000</p>
+          <button onclick="add('Bakso',10000)">+ Tambah</button>
+        </div>
+        <div class="product" data-name="Es Teh">
+          <img src="teh.jpg">
+          <h3>Es Teh Manis</h3><p>Rp 3.000</p>
+          <button onclick="add('Es Teh',3000)">+ Tambah</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cart" id="cart">
+      <h2> Keranjang Pesanan</h2>
+      <div id="items">Belum ada pesanan</div>
+      <h3>Total: <span id="total">Rp 0</span></h3>
+      <button onclick="checkout()">Bayar Sekarang</button>
+    </section>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
